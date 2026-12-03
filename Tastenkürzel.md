@@ -14,6 +14,7 @@ Jede Aktion steht auch in der Menüleiste.
 | ⌃⌘I / ⌃⌘K | Info / Chat |
 | ⌘, | Einstellungen |
 | ⌥⌘B | Systemleiste ein und aus |
+| ⌃⌥⌘P | Neues Projekt |
 
 ## Seiten
 
@@ -24,8 +25,8 @@ Jede Aktion steht auch in der Menüleiste.
 | ⌥⌘7 | Modelle laden |
 | ⌥⌘9 | Wiki |
 | ⌥⌘0 | Dateien |
-| ⌃⌘1 | KI-Übersicht |
-| ⌃⌘2 | Testcenter |
+| ⌃⌘8 | KI-Übersicht |
+| ⌃⌘9 | Testcenter |
 
 ## Chat und KI
 

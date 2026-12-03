@@ -2,7 +2,7 @@
 
 In der Seitenleiste steht unter E-Mail der Abschnitt **KI** mit zwei Seiten.
 
-## KI-Übersicht (⌃⌘1)
+## KI-Übersicht (⌃⌘8)
 
 Die ganze KI an einer Stelle:
 
@@ -12,7 +12,7 @@ Die ganze KI an einer Stelle:
 - **Agenten:** wie viele es gibt und wie viele eingeschaltet sind.
 - **Modelle auf diesem Mac** und der **letzte Testlauf**, je mit einem Knopf zur passenden Seite.
 
-## Testcenter (⌃⌘2)
+## Testcenter (⌃⌘9)
 
 ![Testcenter](https://raw.githubusercontent.com/Piranha1605/Mothership/main/docs/bilder/testcenter.png)
 
