@@ -13,6 +13,7 @@ Jede Aktion steht auch in der Menüleiste.
 | ⌥⌘I | Rechte Spalte ein und aus |
 | ⌃⌘I / ⌃⌘K | Info / Chat |
 | ⌘, | Einstellungen |
+| ⌥⌘B | Systemleiste ein und aus |
 
 ## Seiten
 
@@ -23,6 +24,8 @@ Jede Aktion steht auch in der Menüleiste.
 | ⌥⌘7 | Modelle laden |
 | ⌥⌘9 | Wiki |
 | ⌥⌘0 | Dateien |
+| ⌃⌘1 | KI-Übersicht |
+| ⌃⌘2 | Testcenter |
 
 ## Chat und KI
 
@@ -34,6 +37,7 @@ Jede Aktion steht auch in der Menüleiste.
 | ⌥⌘K | KI zu gewählten Dateien fragen |
 | ⌃⌥⌘K | Modell im Chat ausprobieren |
 | ⌘. | Stopp |
+| ⌃⌘L / ⌃⌘. | Testlauf starten / abbrechen |
 
 ## Notizen
 
@@ -83,6 +87,13 @@ Jede Aktion steht auch in der Menüleiste.
 | ⌥⌘V | Objekte hierher bewegen |
 | Leertaste | Übersicht (Quick Look) |
 | ⌥⌘. | Kopieren abbrechen |
+| ⌘O | Öffnen (Text, Markdown, PDF in Mothership) |
+| ⌘S | Dokument sichern |
+| ⌃⌘P | Markdown-Vorschau |
+| ⌥⇧⌘E / ⌥⇧⌘H | Als PDF / HTML exportieren |
+| ⌃⌘H, ⌃⌘U, ⌃⌘X | Markieren, Unterstreichen, Durchstreichen (PDF) |
+| ⌃⌘O, ⌃⌘J, ⌃⌘G | Notiz, Textfeld, Unterschrift (PDF) |
+| ⌃⌘Y | Texterkennung (PDF) |
 
 ## KI-Modelle
 

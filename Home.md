@@ -1,6 +1,6 @@
 # Willkommen bei Mothership
 
-Mothership bringt deinen Arbeitstag in ein Fenster: Kalender, Aufgaben, Notizen, E-Mail, Wiki, Dateien, Agenten und KI-Modelle. Es ist eine native Mac-App, braucht kein Konto und schickt nichts in eine Cloud.
+Mothership bringt deinen Arbeitstag in ein Fenster: Kalender, Aufgaben, Notizen, E-Mail, Wiki, Dateien, Agenten, KI-Übersicht, Testcenter und KI-Modelle. Es ist eine native Mac-App, braucht kein Konto und schickt nichts in eine Cloud.
 
 ![Mothership](https://raw.githubusercontent.com/Piranha1605/Mothership/main/docs/bilder/startseite-hell.png)
 
@@ -20,8 +20,10 @@ Mothership bringt deinen Arbeitstag in ein Fenster: Kalender, Aufgaben, Notizen,
 | [E-Mail](E-Mail) | Postfächer lesen, schreiben, ordnen |
 | [Wiki](Wiki) | Dein Markdown-Wiki lesen, pflegen und mit KI erweitern |
 | [Dateien](Dateien) | Der Finder in Mothership |
+| [Dokumente und PDF](Dokumente-und-PDF) | Text und Markdown bearbeiten, exportieren, PDFs markieren und unterschreiben |
 | [KI und Chat](KI-und-Chat) | Fragen stellen, Vorschläge annehmen, Recherche, Sprache |
 | [Agenten](Agenten) | Aufträge, die von selbst laufen |
+| [KI-Übersicht und Testcenter](KI-Übersicht-und-Testcenter) | Die KI an einer Stelle, Modelle prüfen |
 | [KI-Modelle](KI-Modelle) | Modelle auf dem Mac finden, laden, aufräumen |
 | [Einstellungen](Einstellungen) | Alles, was sich einstellen lässt |
 

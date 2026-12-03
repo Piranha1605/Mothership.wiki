@@ -22,6 +22,7 @@ Links die Orte, Laufwerke und farbigen Tags, unten der Pfad. Zurück und Vor mit
 - Kopieren und Bewegen per Ziehen, ⌘C und ⌘V oder ⌥⌘V. Gibt es den Namen schon, fragt Mothership: Ersetzen, Beide behalten oder Stoppen.
 - Tags des Finders vergeben und entfernen, der Finder sieht dieselben.
 - Suchen (⌘F) nach Name und Inhalt, auf dem ganzen Mac oder im Ordner.
+- **Dokumente:** Text und Markdown öffnen im Editor, PDFs mit Werkzeugen, Export als PDF oder HTML. Mehr unter [Dokumente und PDF](Dokumente-und-PDF).
 - **CSV als Tabelle:** sortieren, Zellen ändern, Zeilen hinzufügen und löschen, ⌘S sichert mit gleichem Trennzeichen und Zeichensatz.
 - **KI fragen** (⌥⌘K) zu gewählten Dateien: Die KI liest Text, PDF und Word.
 

@@ -14,7 +14,7 @@ Sagst du Nein, erklärt die Seite, was fehlt, und öffnet auf Wunsch die passend
 
 ![Fenster](https://raw.githubusercontent.com/Piranha1605/Mothership/main/docs/bilder/startseite-hell.png)
 
-- **Links** die Seitenleiste mit allen Seiten. Ganz unten öffnet **Einstellungen** das Einstellungsfenster.
+- **Links** die Seitenleiste mit allen Seiten. Ganz unten öffnet **Einstellungen** (⌘,) die Einstellungen im selben Fenster; die Seitenleiste zeigt dann ihre Bereiche, **Zurück zu Mothership** oder Escape führt zurück.
 - **In der Mitte** die gewählte Seite.
 - **Rechts** Info oder Chat. ⌥⌘I blendet die Spalte ein und aus, ⌃⌘I zeigt Info, ⌃⌘K den Chat.
 - **Oben rechts** die Internet-Leuchte und die Suche (⌘F).

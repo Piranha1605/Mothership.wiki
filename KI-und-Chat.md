@@ -4,6 +4,12 @@ Der Chat steht rechts (⌃⌘K). Die KI läuft auf deinem Mac: Apples KI oder ei
 
 ![Chat](https://raw.githubusercontent.com/Piranha1605/Mothership/main/docs/bilder/chat.png)
 
+## Oben im Chat
+
+Drei Kacheln legen an: **Neue Notiz**, **Neue Aufgabe** und **Neues Projekt …**. Ein Projekt bekommt einen Ordner unter `files/projekte` und eine Wiki-Seite mit Ziel, nächsten Schritten und Notizen. Auf der Seite startet **In Claude Code öffnen** Claude Code in diesem Ordner.
+
+Die Fragen der **Schnellauswahl** lassen sich ändern, ergänzen, löschen und umsortieren: **Bearbeiten …** unter den Fragen oder Rechtsklick auf eine Frage.
+
 ## Fragen
 
 - Nach Terminen und Aufgaben: „Was steht heute an?“, „Wann habe ich morgen Zeit?“.
@@ -14,6 +20,8 @@ Der Chat steht rechts (⌃⌘K). Die KI läuft auf deinem Mac: Apples KI oder ei
 - **Stopp:** ⌘. oder Escape.
 
 ## KI wählen
+
+Einen Überblick über alles gibt die [KI-Übersicht](KI-Übersicht-und-Testcenter) (⌃⌘1). Welches Modell wofür taugt, zeigt das Testcenter (⌃⌘2).
 
 Einstellungen > KI: KI ein und aus, je Aufgabe ein Modell (Chat, Sprache, Recherche, Wiki). Ein eigenes KI-Programm bindest du mit **Verbindung prüfen** an. Mothership spricht nur mit Programmen auf diesem Mac. Eine Speichergrenze schützt vor Modellen, die zu viel Arbeitsspeicher brauchen.
 

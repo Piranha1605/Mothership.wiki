@@ -12,8 +12,10 @@
 - [E-Mail](E-Mail)
 - [Wiki](Wiki)
 - [Dateien](Dateien)
+- [Dokumente und PDF](Dokumente-und-PDF)
 - [KI und Chat](KI-und-Chat)
 - [Agenten](Agenten)
+- [KI-Übersicht und Testcenter](KI-Übersicht-und-Testcenter)
 - [KI-Modelle](KI-Modelle)
 - [Einstellungen](Einstellungen)
 

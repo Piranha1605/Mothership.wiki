@@ -23,8 +23,11 @@ Die Seite Wiki (⌥⌘9) arbeitet direkt mit einem Ordner voller Markdown-Dateie
 
 ⌥⌘G zeigt alle Seiten als Punkte und Links als Linien, ⇧⌥⌘G nur die Umgebung der Seite. Farben nach Bereich: Eingang, Quellen, Entitäten, Konzepte, Analysen. Schalter unter dem Graphen: Nur Wiki, Anhänge, Seiten ohne Links, Links ohne Ziel, Namen, Brücken. Info rechts zeigt die **Inseln**: Teile ohne Verbindung zum Rest. Eine Insel lässt sich ans Wiki anbinden oder ausblenden.
 
+Mausrad und zwei Finger zoomen zum Zeiger. Ziehen auf freier Fläche verschiebt die Ansicht, Ziehen eines Punkts verschiebt den Punkt, ein Doppelklick auf freie Fläche zeigt wieder alles.
+
 ## Eingang und KI
 
+- Vorschläge, Eingang, Lesezeichen, jedes Thema und Tags klappen in der Liste einzeln auf und zu. Das bleibt so nach einem Neustart.
 - Oben in der Liste steht der **Eingang**: neue Rohdateien ohne Quellseite. **Quellseite anlegen …** geht ganz ohne KI.
 - Artikel aus dem Browser kommen über den Knopf „In Mothership“ in der Lesezeichenleiste oder Ablage > **Artikel in den Eingang …** (⌃⌘E).
 - Die KI arbeitet Neues von selbst ein. Was sie ändern möchte, kommt immer als Vorschlag mit markierten Unterschieden.
