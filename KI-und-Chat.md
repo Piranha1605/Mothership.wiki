@@ -29,6 +29,8 @@ Einstellungen > KI: KI ein und aus, je Aufgabe ein Modell (Chat, Sprache, Recher
 
 Einstellungen > KI > **Claude über dein Abo** ist aus, bis du es einschaltest. Danach lässt sich Claude je Aufgabe wählen. Jede Anfrage steht im Internet-Protokoll. Private Ordner, Schlüssel und Seiten mit `cloud: false` gehen nie zu Claude.
 
+Dafür braucht es Claude Code auf deinem Mac, angemeldet mit deinem Claude-Abo. Ist es nicht angemeldet, öffnet **Bei Claude anmelden …** das Terminal schon mit der Anmeldung; du bestätigst nur im Browser. Kommst du zurück zu Mothership, prüft es gleich wieder.
+
 ## Ohne KI
 
 Alles andere geht wie immer, wenn die KI aus ist oder dein Mac sie nicht kann. Der Morgenüberblick, das Schnell-Anlegen und Wiki prüfen haben eigene Wege ohne Modell.
