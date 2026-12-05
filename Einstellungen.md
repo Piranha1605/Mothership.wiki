@@ -13,7 +13,7 @@
 | Wetter | Dein Ort |
 | Internet | Erlaubnis je Zweck |
 | KI | KI ein und aus, Modell je Aufgabe, eigenes KI-Programm, Dateien, Claude |
-| Claude Code | Anschluss für Claude Code, aus bis zum Einschalten |
+| Claude Code | Anschluss für Claude Code, aus bis zum Einschalten. **In Claude Code eintragen** trägt Mothership mit dem aktuellen Schlüssel in Claude Code ein, ohne Terminal; danach Claude Code neu starten. Meldet sich Claude Code mit einem alten Schlüssel („HTTP 401“), sagt die Seite das und zeigt auf den Knopf |
 | Modelle | Suchordner für KI-Modelle |
 
 Das Erscheinungsbild und den Stil gibt es auch im Menü Darstellung > **Erscheinungsbild und Stil**.
